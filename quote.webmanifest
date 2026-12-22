@@ -1,14 +1,14 @@
 {
-  "name": "הצעות מחיר SADRONE",
-  "short_name": "הצעות SADRONE",
-  "description": "הצעות מחיר וחתימת לקוחות לעבודה ברחפן",
+  "name": "SADRONE ניהול העסק",
+  "short_name": "SADRONE",
+  "description": "יומן, לקוחות, הצעות מחיר וכסף",
   "lang": "he",
   "dir": "rtl",
   "start_url": "/quote",
   "scope": "/quote",
   "display": "standalone",
-  "background_color": "#F2F3EE",
-  "theme_color": "#F2F3EE",
+  "background_color": "#0F1F16",
+  "theme_color": "#0F1F16",
   "icons": [
     { "src": "/icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
     { "src": "/icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
